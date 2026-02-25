@@ -1,0 +1,219 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Hi chatbot",
+        "Hello bot"
+      ],
+      "responses": [
+        "Hello! I am your AI Career Advisor.",
+        "Hi! Let's plan your career together.",
+        "Hey! Ask me anything about careers."
+      ]
+    },
+
+    {
+      "tag": "data_science",
+      "patterns": [
+        "How to become data scientist",
+        "Data science roadmap",
+        "data science road map",
+        "career in data science",
+        "skills for data science",
+        "how start data science",
+        "learn data science",
+        "data science learning path",
+        "what to study for data science",
+        "data science career guidance",
+        "data scientist skills",
+        "steps to become data scientist"
+      ],
+      "responses": [
+        "Start with Python, Statistics, SQL, Machine Learning and build real-world projects.",
+        "Focus on data analysis, ML algorithms, visualization and deployment skills.",
+        "Build projects, learn ML concepts and practice explaining your work."
+      ]
+    },
+
+    {
+      "tag": "ai_engineer",
+      "patterns": [
+        "AI career path",
+        "How to become AI engineer",
+        "AI roadmap",
+        "artificial intelligence career",
+        "learn AI",
+        "AI learning path",
+        "skills needed for AI engineer",
+        "career in artificial intelligence",
+        "AI engineer skills",
+        "how to start AI"
+      ],
+      "responses": [
+        "Learn Python, Deep Learning, Neural Networks, NLP and model deployment.",
+        "AI Engineers work with deep learning frameworks like TensorFlow and PyTorch.",
+        "Focus on mathematics, ML, deep learning and real AI projects."
+      ]
+    },
+
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "machine learning roadmap",
+        "learn machine learning",
+        "machine learning career",
+        "how to learn machine learning",
+        "ML learning path",
+        "machine learning skills",
+        "ML engineer roadmap"
+      ],
+      "responses": [
+        "Learn supervised learning, unsupervised learning, model evaluation and feature engineering.",
+        "Start with regression, classification, clustering and practice with datasets.",
+        "Focus on scikit-learn, statistics and model deployment."
+      ]
+    },
+
+    {
+      "tag": "resume_tips",
+      "patterns": [
+        "Improve my resume",
+        "resume tips",
+        "how to build resume",
+        "data science resume",
+        "resume for fresher",
+        "what projects for resume",
+        "resume improvement",
+        "how to make strong resume"
+      ],
+      "responses": [
+        "Keep resume one page, highlight projects and quantify achievements.",
+        "Add GitHub links, deployed projects and technical skills clearly.",
+        "Focus more on projects than certifications."
+      ]
+    },
+
+    {
+      "tag": "portfolio",
+      "patterns": [
+        "build portfolio",
+        "github portfolio tips",
+        "portfolio projects",
+        "how to create portfolio",
+        "data science portfolio",
+        "AI portfolio ideas",
+        "best projects for portfolio"
+      ],
+      "responses": [
+        "Maintain GitHub with clean READMEs, screenshots and deployed apps.",
+        "Include ML projects, dashboards and GenAI applications.",
+        "Quality projects matter more than quantity."
+      ]
+    },
+
+    {
+      "tag": "internship",
+      "patterns": [
+        "How to get internship",
+        "AI internship",
+        "Data science internship",
+        "how to apply internship",
+        "internship preparation",
+        "getting internship in AI",
+        "fresher internship tips"
+      ],
+      "responses": [
+        "Apply consistently, build niche projects and optimize LinkedIn profile.",
+        "Reach out to startups and showcase deployed projects.",
+        "Practice explaining your projects clearly."
+      ]
+    },
+
+    {
+      "tag": "interview_preparation",
+      "patterns": [
+        "Interview preparation",
+        "data science interview tips",
+        "how to prepare interview",
+        "AI interview questions",
+        "ML interview preparation",
+        "technical interview preparation",
+        "how crack data science interview"
+      ],
+      "responses": [
+        "Revise Python, SQL, ML concepts and be ready to explain projects.",
+        "Practice real interview questions and mock interviews.",
+        "Communication and project explanation matter a lot."
+      ]
+    },
+
+    {
+      "tag": "skills_required",
+      "patterns": [
+        "skills needed for data science",
+        "important data science skills",
+        "what skills should I learn",
+        "AI skills required",
+        "technical skills for AI",
+        "skills for machine learning"
+      ],
+      "responses": [
+        "Python, SQL, Statistics, Machine Learning, Data Visualization and Communication skills.",
+        "Strong fundamentals and projects matter more than tools."
+      ]
+    },
+
+    {
+      "tag": "salary",
+      "patterns": [
+        "data scientist salary",
+        "AI engineer salary",
+        "salary in data science",
+        "fresher salary data science",
+        "AI salary India"
+      ],
+      "responses": [
+        "Entry-level data scientists in India typically earn 4–10 LPA depending on skills and projects.",
+        "AI engineer salaries increase rapidly with experience and strong portfolios."
+      ]
+    },
+
+    {
+      "tag": "motivation",
+      "patterns": [
+        "I feel lost in career",
+        "career confusion",
+        "I don't know what to do",
+        "no motivation to study",
+        "career advice"
+      ],
+      "responses": [
+        "Start small, learn daily and focus on building projects instead of comparing yourself.",
+        "Consistency beats talent. Build one project at a time."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "exit",
+        "quit"
+      ],
+      "responses": [
+        "Good luck with your career!",
+        "Keep learning and growing!",
+        "See you soon!"
+      ]
+    }
+  ]
+}
